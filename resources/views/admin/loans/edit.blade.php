@@ -40,7 +40,8 @@
                     </div>
                     <div class="col">
                         <label>Rencana Kembali</label>
-                        <input type="date" name="tanggal_kembali_rencana" class="form-control" value="{{ old('tanggal_kembali_rencana', optional($loan->tanggal_kembali_rencana)->format('Y-m-d') ?? '') }}">                    </div>
+                        <input type="date" name="tanggal_kembali_rencana" class="form-control" value="{{ old('tanggal_kembali_rencana', optional($loan->tanggal_kembali_rencana)->format('Y-m-d') ?? '') }}">                    
+                    </div>
                 </div>
                 <div class="mb-3">
                     <label>Status</label>
